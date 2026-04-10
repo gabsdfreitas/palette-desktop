@@ -17,3 +17,5 @@ A cross-platform desktop application that beautifully dithers your images into p
 * **Bundler:** [Vite](https://vitejs.dev/)
 
 # Screenshot:
+
+<img width="1339" height="916" alt="image" src="https://github.com/user-attachments/assets/dcb51be6-2d3e-4645-b682-971c14ab90ee" />

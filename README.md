@@ -1,19 +1,19 @@
-# README
+# 🎨 Palette Picker
 
-## About
+A cross-platform desktop application that beautifully dithers your images into popular retro and modern color palettes. Built with a sleek glassmorphism UI, Palette Picker runs entirely locally on your machine—no cloud uploads required.
 
-This is the official Wails Vanilla template.
+## ✨ Features
 
-You can configure the project by editing `wails.json`. More information about the project settings can be found
-here: https://wails.io/docs/reference/project-config
+* **Floyd-Steinberg Dithering:** High-quality image processing to match your favorite aesthetics.
+* **10+ Built-in Palettes:** Includes Dracula, Catppuccin Mocha, Gruvbox, Nord, Kanagawa, GameBoy, Monokai, and more.
+* **Cross-Platform:** Available for Windows, macOS, and Linux.
+* **Native Integration:** Uses your operating system's native file picker for saving processed images seamlessly.
+* **Beautiful UI:** Custom glassmorphism design with responsive Light and Dark modes.
 
-## Live Development
+## 🛠️ Tech Stack
 
-To run in live development mode, run `wails dev` in the project directory. This will run a Vite development
-server that will provide very fast hot reload of your frontend changes. If you want to develop in a browser
-and have access to your Go methods, there is also a dev server that runs on http://localhost:34115. Connect
-to this in your browser, and you can call your Go code from devtools.
+* **Backend:** [Go](https://go.dev/) & [Wails](https://wails.io/)
+* **Frontend:** Vanilla JavaScript, HTML5 Canvas, & CSS
+* **Bundler:** [Vite](https://vitejs.dev/)
 
-## Building
-
-To build a redistributable, production mode package, use `wails build`.
+# Screenshot:

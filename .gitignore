@@ -1,0 +1,25 @@
+cat << 'EOF' > .gitignore
+# Mac OS artifacts
+.DS_Store
+
+# Frontend dependencies and builds
+frontend/node_modules/
+frontend/dist/
+
+# Wails built binaries and artifacts
+.app/
+build/bin/
+build/AppDir/
+build/darwin/
+build/windows/
+*.AppImage
+
+# Go specific
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+EOF

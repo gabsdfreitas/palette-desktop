@@ -1,0 +1,34 @@
+{
+  "$schema": "https://wails.io/schemas/wails.json",
+  "name": "Palette Picker",
+  "outputfilename": "palette-picker",
+  "frontend:install": "npm install",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "http://localhost:5173",
+  "author": {
+    "name": "Gabriel",
+    "email": ""
+  },
+  "info": {
+    "companyName": "",
+    "productName": "Palette Picker",
+    "productVersion": "1.0.0",
+    "copyright": "",
+    "comments": ""
+  },
+  "platforms": {
+    "darwin": {
+      "icon": "icon.icns",
+      "bundleId": "com.palettepicker.app"
+    },
+    "linux": {
+      "icon": "build/appicon.png",
+      "bundleId": "com.palettepicker.app"
+    },
+    "windows": {
+      "icon": "build/windows/icon.ico",
+      "bundleId": "com.palettepicker.app"
+    }
+  }
+}

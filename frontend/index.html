@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palette Picker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <button id="themeToggle" class="theme-btn">☀️ Light Mode</button>
+
+    <div class="glass-header">
+        <h1>Palette Picker</h1>
+        <p class="subtitle">Upload your image to switch its palette</p>
+    </div>
+
+    <div class="glass-panel">
+        <div class="control-group">
+            <label>1. Upload Source</label>
+            <label for="imageUpload" class="file-btn" id="fileLabel">
+                Click to choose an image...
+            </label>
+            <input type="file" id="imageUpload" accept="image/png, image/jpeg, image/jpg">
+        </div>
+
+        <div class="control-group">
+            <label>2. Choose Aesthetic</label>
+            <div class="custom-select" id="customSelect">
+                <div class="select-selected" id="selectSelected">Dracula</div>
+                <div class="select-items select-hide" id="selectItems">
+                    <div data-value="catppuccin">Catppuccin Mocha</div>
+                    <div data-value="dracula">Dracula</div>
+                    <div data-value="gray1bit">Gray Scale 1 bit (Black & White)</div>
+                    <div data-value="gray2bits">Gray Scale 2 bits</div>
+                    <div data-value="gray4shades">Gray, 4 shades, gamma-corrected</div>
+                    <div data-value="gruvbox">Gruvbox</div>
+                    <div data-value="icecreamgb">Ice Cream GB</div>
+                    <div data-value="kanagawa">Kanagawa</div>
+                    <div data-value="kirokazegb">Kirokaze GameBoy</div>
+                    <div data-value="monokai">Monokai</div>
+                    <div data-value="nord">Nord</div>
+                </div>
+            </div>
+        </div>
+
+        <button id="processBtn" class="main-btn" disabled>Initialize Conversion</button>
+        <div id="status"></div>
+
+        <div class="preview-area">
+            <div class="image-box">
+                <h3>ORIGINAL</h3>
+                <img id="previewImage" style="display: none;">
+                <canvas id="processCanvas" style="display:none;"></canvas>
+            </div>
+            <div class="image-box">
+                <h3>PROCESSED</h3>
+                <img id="resultImage" style="display: none;">
+                <div id="downloadContainer" style="display: none; width: 100%;"></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="downloadModal" class="modal-overlay" style="display: none;">
+        <div class="modal-content">
+            <h3>Image Saved</h3>
+            <p>The processed image has been successfully saved.</p>
+            <button id="closeModalBtn" class="main-btn">Ok</button>
+        </div>
+    </div>
+    
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
